@@ -3,7 +3,7 @@
 Welcome to the electronics documentation of **RoboFEI@AtWork**.  
 This Wiki aims to provide a clear and detailed overview of the electronic systems used in our robot, including the design decisions, schematics, components, and communication protocols.
 
-Whether you are part of the team, a new contributor, or simply curious about the project, this documentation is written to be accessible—even if you don’t have an extensive background in electronics.
+Whether you are part of the team, a new contributor, or simply curious about the project, this documentation is written to be accessible even if you don’t have an extensive background in electronics.
 
 ## 📌 What You’ll Find Here
 
