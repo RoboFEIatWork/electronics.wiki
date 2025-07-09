@@ -10,7 +10,7 @@ The **Printed Circuit Board (PCB)** serves as the backbone of the robot's electr
 
 This section of the Wiki is divided into the following topics:
 
-- [🔌 Power](./Power)  
+- [🔌 Power](./PCB Power)  
   Power distribution, voltage regulation, and protections.
 
 - [📊 Sensors](./Sensors)  
