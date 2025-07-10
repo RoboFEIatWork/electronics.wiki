@@ -1,1 +1,0 @@
-the sensors idghwpiojgko´wdjg
