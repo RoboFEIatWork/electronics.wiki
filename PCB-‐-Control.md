@@ -21,6 +21,7 @@ Besides motor control, the drivers incorporate essential protection mechanisms, 
 - Supports currents and voltages suitable for our project, providing stable performance under variable loads.
 - Integrates easily with the ESP32 through PWM control signals, with the possibility of status monitoring.
 
+---
 ### 📌 Summary
 
 | Item                 | Specification                         |
